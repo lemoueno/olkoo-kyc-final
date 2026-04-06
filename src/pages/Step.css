@@ -1,0 +1,156 @@
+/* Step.css — shared layout — no backgrounds, no shadows, no border-radius, no image effects */
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 36px 40px 28px;
+  animation: fadeUp 0.28s ease both;
+  min-height: 340px;
+}
+
+/* Step icon — no shadow, no border-radius */
+.step-icon {
+  width: 52px; height: 52px;
+  border: 2px solid var(--ndop-gold);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--ndop-gold);
+  background: var(--ndop-indigo);
+  margin-bottom: 18px;
+  flex-shrink: 0;
+}
+
+/* Headings */
+.step-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--ndop-indigo);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+.step-subtitle {
+  font-size: 13.5px;
+  color: var(--subtext);
+  text-align: center;
+  margin-bottom: 26px;
+  line-height: 1.65;
+  max-width: 340px;
+}
+
+/* Info banner — no border-radius */
+.info-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: none;
+  border: 1px solid var(--accent-border);
+  padding: 11px 13px;
+  width: 100%;
+  margin-bottom: 20px;
+  font-size: 12.5px;
+  color: var(--subtext);
+  line-height: 1.6;
+}
+.info-banner svg { color: var(--ndop-gold); flex-shrink: 0; margin-top: 1px; }
+.info-banner strong { color: var(--ndop-indigo); font-weight: 600; }
+
+/* Tips list */
+.tips { width: 100%; margin-bottom: 18px; display: flex; flex-direction: column; gap: 8px; }
+.tip  { display: flex; align-items: center; gap: 9px; font-size: 13px; color: var(--subtext); }
+.tip-dot {
+  width: 18px; height: 18px;
+  border: 1.5px solid var(--success-border);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  color: var(--success);
+}
+
+/* Form grid */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+/* Field */
+.field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 2px;
+}
+.field label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ndop-indigo);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.field .required { color: var(--error); }
+.field .helper   { font-size: 11.5px; color: var(--muted-text, var(--subtext)); margin-top: 1px; font-style: italic; }
+
+/* Inputs — gold border + soft rounded shadow */
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px 13px;
+  border: 1.5px solid var(--ndop-gold);
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: var(--text);
+  background: var(--primary-pale);
+  outline: none;
+  box-shadow: 0 2px 8px rgba(11, 30, 54, 0.07), 0 1px 2px rgba(11, 30, 54, 0.05);
+  transition: background 0.18s, border-color 0.18s, box-shadow 0.18s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.field input::placeholder { color: var(--dot-inactive); }
+.field input:hover,
+.field select:hover { background: var(--primary-light); }
+.field input:focus,
+.field select:focus {
+  background: var(--primary-pale);
+  border-color: var(--ndop-gold);
+  box-shadow: 0 3px 12px rgba(212, 168, 67, 0.18), 0 1px 3px rgba(212, 168, 67, 0.12);
+}
+.field input.err,
+.field select.err {
+  background: var(--error-light);
+  border-color: var(--error);
+}
+.field select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%233B5068' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+  background-color: var(--primary-pale);
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+/* Error message */
+.err-msg {
+  font-size: 11.5px;
+  color: var(--error);
+  min-height: 16px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@media (max-width: 560px) {
+  .step      { padding: 26px 20px 20px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .full      { grid-column: 1; }
+  .step-title { font-size: 21px; }
+}

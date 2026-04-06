@@ -1,0 +1,37 @@
+/* CardHeader.css — no border-radius, no shadows */
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--subtext);
+  font-size: 13px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color 0.15s;
+}
+.back-btn:hover { color: var(--ndop-indigo); }
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.header-lock { color: var(--ndop-teal); }
+.header-badge {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--subtext);
+  letter-spacing: 0.04em;
+}

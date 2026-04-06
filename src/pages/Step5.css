@@ -1,0 +1,81 @@
+/* Step5.css — no border-radius, no shadows, no image effects */
+
+.review-table {
+  border: 1.5px solid var(--border);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+.review-header {
+  display: flex; align-items: center;
+  padding: 9px 16px;
+  background: var(--ndop-indigo);
+  border-bottom: 1px solid rgba(245,240,232,0.12);
+  font-size: 10.5px; font-weight: 700;
+  color: rgba(245,240,232,0.60);
+  font-family: var(--font-mono);
+  text-transform: uppercase; letter-spacing: 0.08em;
+  gap: 10px;
+}
+.review-header span:first-child  { width: 110px; flex-shrink: 0; }
+.review-header span:nth-child(2) { flex: 1; }
+
+.review-row {
+  display: flex; align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  gap: 10px;
+  transition: background 0.15s;
+}
+.review-row:last-child { border-bottom: none; }
+.review-row:hover { background: var(--primary-pale); }
+
+.review-key {
+  width: 110px; flex-shrink: 0;
+  font-size: 11px; font-weight: 700;
+  color: var(--subtext);
+  text-transform: uppercase; letter-spacing: 0.05em;
+  font-family: var(--font-mono);
+}
+.review-val {
+  flex: 1;
+  font-size: 13.5px; font-weight: 500;
+  color: var(--text);
+}
+
+.edit-btn {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  padding: 4px 11px;
+  font-family: var(--font-body); font-size: 12px; font-weight: 500;
+  color: var(--subtext); cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+  flex-shrink: 0;
+}
+.edit-btn:hover {
+  border-color: var(--ndop-teal);
+  color: var(--ndop-teal);
+}
+.edit-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.declaration-row {
+  display: flex; align-items: flex-start;
+  gap: 10px; width: 100%;
+  cursor: pointer; user-select: none;
+  margin-bottom: 4px;
+}
+.declaration-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.declaration-text { font-size: 12.5px; color: var(--subtext); line-height: 1.65; }
+
+/* Consent box — shared with Step1 */
+.consent-box {
+  width: 17px; height: 17px;
+  border: 2px solid var(--border);
+  background: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+  transition: border-color 0.18s, background 0.18s;
+}
+.consent-box.checked {
+  border-color: var(--ndop-indigo);
+  background: var(--ndop-indigo);
+}

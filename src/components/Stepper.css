@@ -1,0 +1,60 @@
+/* Stepper.css — numbered circle style */
+
+.stepper-wrap {
+  padding: 16px 28px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.dot {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: #fff;
+  color: var(--subtext);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-body);
+  font-size: 12px; font-weight: 500;
+  flex-shrink: 0;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  position: relative;
+  z-index: 1;
+}
+
+.dot.active {
+  background: var(--ndop-gold);
+  border-color: var(--ndop-gold);
+  color: var(--ndop-indigo);
+  font-weight: 700;
+}
+
+.dot.done {
+  background: var(--ndop-indigo);
+  border-color: var(--ndop-indigo);
+  color: #fff;
+  font-size: 13px;
+}
+
+.line {
+  flex: 1;
+  height: 1.5px;
+  background: var(--border);
+  transition: background 0.2s;
+}
+.line.done { background: var(--ndop-indigo); }
+
+.step-label {
+  font-size: 11px;
+  color: var(--subtext);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
