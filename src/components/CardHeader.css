@@ -15,7 +15,7 @@
   background: none;
   border: none;
   color: var(--subtext);
-  font-size: 13px;
+  font-size: 15px;
   font-family: var(--font-body);
   cursor: pointer;
   padding: 4px 0;
@@ -30,7 +30,7 @@
 }
 .header-lock { color: var(--ndop-teal); }
 .header-badge {
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
   color: var(--subtext);
   letter-spacing: 0.04em;

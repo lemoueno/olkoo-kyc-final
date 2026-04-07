@@ -10,7 +10,7 @@
   border-radius: 20px;
   padding: 5px 12px;
   font-family: var(--font-body);
-  font-size: 12px; font-weight: 600;
+  font-size: 14px; font-weight: 600;
   color: rgba(11, 30, 54, 0.65);
   cursor: pointer;
   transition: border-color 0.15s, background 0.15s, color 0.15s;
@@ -22,8 +22,8 @@
 }
 .lang-trigger:focus-visible { outline: 2px solid var(--ndop-gold); outline-offset: 2px; }
 
-.lang-flag   { font-size: 15px; }
-.lang-code   { font-size: 11px; letter-spacing: 0.06em; }
+.lang-flag   { font-size: 17px; }
+.lang-code   { font-size: 13px; letter-spacing: 0.06em; }
 .lang-chevron { font-size: 8px; opacity: 0.45; }
 
 /* Dropdown — rounded, soft border */
@@ -44,7 +44,7 @@
 .lang-option {
   display: flex; align-items: center; gap: 9px;
   padding: 9px 13px;
-  font-size: 13px; color: var(--text);
+  font-size: 15px; color: var(--text);
   cursor: pointer;
   transition: background 0.12s;
 }

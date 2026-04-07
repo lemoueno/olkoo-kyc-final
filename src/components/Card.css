@@ -37,7 +37,7 @@
   align-items: center;
   gap: 9px;
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
   color: var(--ndop-indigo);
   letter-spacing: 0.02em;
@@ -68,26 +68,26 @@
   .card-page { padding: 10px 8px; gap: 10px; }
   .card-lang-bar { top: 10px; right: 12px; }
   .card-brand-row { width: 100%; }
-  .card-brand { font-size: 11px; }
+  .card-brand { font-size: 13px; }
   .card-brand__mark { width: 22px; height: 22px; }
 
   .step { padding: 14px 14px 12px !important; gap: 10px !important; }
-  .step-title { font-size: 16px !important; }
-  .step-subtitle { font-size: 11px !important; }
+  .step-title { font-size: 18px !important; }
+  .step-subtitle { font-size: 13px !important; }
   .card-header { padding: 10px 14px 6px !important; }
   .stepper-wrap { padding: 8px 14px 12px !important; }
-  .btn { font-size: 12px !important; padding: 10px 16px !important; min-height: 38px !important; }
+  .btn { font-size: 14px !important; padding: 10px 16px !important; min-height: 38px !important; }
   .welcome-art svg { width: 28px !important; height: 28px !important; }
   .step-icon svg { width: 18px !important; height: 18px !important; }
   .camera-frame { height: 150px !important; }
   .face-oval { width: 75px !important; height: 95px !important; }
   .face-emoji { font-size: 36px !important; }
-  input, select, textarea { font-size: 13px !important; padding: 7px 10px !important; }
-  label { font-size: 11px !important; }
+  input, select, textarea { font-size: 15px !important; padding: 7px 10px !important; }
+  label { font-size: 13px !important; }
   .form-grid { gap: 8px !important; }
-  .review-table { font-size: 11px !important; }
-  .id-type { padding: 8px 4px !important; font-size: 11px !important; }
+  .review-table { font-size: 13px !important; }
+  .id-type { padding: 8px 4px !important; font-size: 13px !important; }
   .upload-zone { padding: 12px 8px !important; }
-  .tip { font-size: 11px !important; }
-  .helper, .err-msg { font-size: 10px !important; }
+  .tip { font-size: 13px !important; }
+  .helper, .err-msg { font-size: 12px !important; }
 }

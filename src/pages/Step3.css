@@ -34,7 +34,7 @@
 .id-check.visible { opacity: 1; transform: scale(1); }
 
 .id-img   { font-size: 28px; }
-.id-label { font-size: 11.5px; font-weight: 600; color: var(--subtext); }
+.id-label { font-size: 13.5px; font-weight: 600; color: var(--subtext); }
 .id-type.selected .id-label { color: var(--ndop-indigo); }
 
 .upload-grid {
@@ -61,14 +61,14 @@
 
 .upload-icon   { color: var(--ndop-indigo); opacity: 0.55; display: flex; }
 .upload-check  { display: flex; color: var(--ndop-teal); }
-.upload-label  { font-size: 12.5px; font-weight: 600; color: var(--text); }
-.upload-hint   { font-size: 11px; color: var(--subtext); }
-.upload-filename { font-size: 11px; color: var(--success); font-weight: 500; max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.upload-cta    { font-size: 12px; font-weight: 600; color: var(--ndop-teal); text-decoration: underline; }
-.upload-relink { font-size: 11.5px; color: var(--subtext); text-decoration: underline; cursor: pointer; }
+.upload-label  { font-size: 14.5px; font-weight: 600; color: var(--text); }
+.upload-hint   { font-size: 13px; color: var(--subtext); }
+.upload-filename { font-size: 13px; color: var(--success); font-weight: 500; max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.upload-cta    { font-size: 14px; font-weight: 600; color: var(--ndop-teal); text-decoration: underline; }
+.upload-relink { font-size: 13.5px; color: var(--subtext); text-decoration: underline; cursor: pointer; }
 
 .upload-note {
-  font-size: 11.5px;
+  font-size: 13.5px;
   color: var(--subtext);
   text-align: center;
   margin-top: 7px;

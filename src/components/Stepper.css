@@ -23,7 +23,7 @@
   color: var(--subtext);
   display: flex; align-items: center; justify-content: center;
   font-family: var(--font-body);
-  font-size: 12px; font-weight: 500;
+  font-size: 14px; font-weight: 500;
   flex-shrink: 0;
   transition: background 0.2s, border-color 0.2s, color 0.2s;
   position: relative;
@@ -41,7 +41,7 @@
   background: var(--ndop-indigo);
   border-color: var(--ndop-indigo);
   color: #fff;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .line {
@@ -53,7 +53,7 @@
 .line.done { background: var(--ndop-indigo); }
 
 .step-label {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--subtext);
   letter-spacing: 0.04em;
   text-transform: uppercase;
